@@ -1,11 +1,4 @@
 :root {
-  --bg-color: #c89f9c; /* Fundo Rose */
-  --text-main: #4a3b32; /* Marrom escuro título principal */
-  --text-light: #fbf9f6; /* Bege cpara os parágrafos */
-  --text-highlight: #fbf9f6; /* Bege para o destaque em itálico */
-  --cta-bg: #fbf9f6; /* Fundo do botão em Bege */
-  --cta-text: #966966; /* Texto do botão em Rose */
-  --cta-hover: #ebe5df; /* Hover do botão em bege */
   --font-title: "Playfair Display", serif;
   --font-text: "Lato", sans-serif;
 }
