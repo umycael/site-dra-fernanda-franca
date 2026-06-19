@@ -1,4 +1,9 @@
 :root {
+  --bg-color: #c89f9c;
+  --text-main: #4a3b32;
+  --text-light: #fbf9f6;
+  --text-highlight: #fbf9f6;
+  --cta-bg: #fbf9f6;
   --font-title: "Playfair Display", serif;
   --font-text: "Lato", sans-serif;
 }
